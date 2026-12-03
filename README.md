@@ -2,7 +2,7 @@ Hey, I'm Royce. 👋
 
 I'm a backend engineer in Singapore. 🇸🇬
 
-I built [Open Hansard](https://openhansard.sg), a free, unofficial archive of Singapore's parliamentary record since 1955. Pick an MP and read what they've said. Some speeches name only a role, so [linking them to a member means checking who held it on that sitting date](https://github.com/roycehoe/hansard-scraper#how-it-was-built).
+I built [Open Hansard](https://openhansard.sg), a free, unofficial archive of Singapore's parliamentary record since 1955. Pick an MP and read what they've said. Some speeches name only a role, so [linking them to a member means checking who held it on that sitting date](https://github.com/openhansard/hansard-scraper#how-it-was-built).
 
 I co-founded [Parleh-mate](https://github.com/parleh-mate) in 2023 and wrote its first scraper.
 
